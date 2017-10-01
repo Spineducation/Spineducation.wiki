@@ -5,10 +5,10 @@
 - MySQL - Database
 
 ## May Be:
-Microsoft Power BI - Interactive Data Presentation
+- Microsoft Power BI - Interactive Data Presentation
 
 ## No:
 
 # Research:
 ## Sources for Spine Models in .obj format:
-// to do //
+// to do by maya and Kat//
